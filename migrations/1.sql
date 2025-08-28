@@ -1,0 +1,32 @@
+
+CREATE TABLE personnel (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  rank TEXT NOT NULL,
+  re_number TEXT NOT NULL,
+  is_active BOOLEAN DEFAULT TRUE,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE weekly_schedules (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  week_start_date DATE NOT NULL,
+  week_end_date DATE NOT NULL,
+  title TEXT,
+  is_active BOOLEAN DEFAULT TRUE,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE absences (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  personnel_id INTEGER NOT NULL,
+  weekly_schedule_id INTEGER NOT NULL,
+  absence_type TEXT NOT NULL,
+  day_of_week TEXT,
+  period TEXT,
+  description TEXT,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,1 @@
+UPDATE weekly_schedules SET week_start_date = '2025-08-17', week_end_date = '2025-08-21' WHERE title = '1º Semana AGOSTO' OR (week_start_date = '2025-08-18' AND week_end_date = '2025-08-22');

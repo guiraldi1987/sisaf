@@ -1,0 +1,2 @@
+
+ALTER TABLE personnel ADD COLUMN can_manage BOOLEAN DEFAULT FALSE;

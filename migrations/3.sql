@@ -1,0 +1,2 @@
+
+ALTER TABLE personnel ADD COLUMN is_supervisor BOOLEAN DEFAULT FALSE;
